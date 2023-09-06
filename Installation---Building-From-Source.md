@@ -20,4 +20,4 @@ To build GoAT from source simply perform the following:
     `go install`
 - Done!
 
-Still having issues? Check to ensure your go installation path (where `go install` binaries go, is added to your PATH environment variable)
+Still having issues? Check to ensure your go installation path (where `go install` binaries go) is added to your PATH environment variable)
