@@ -41,3 +41,14 @@ tasks:
   - name: Get routes
     cmd: ip route
 ```
+
+## Running a Playbook
+Assuming you have a working installation of GoAT and it has been added to your PATH environment variable. Use the following
+command to run a playbook with a given inventory file:
+
+`goat --inventory [path to inventory file] [path to playbook file]`
+
+for example
+
+`goat --inventory ./myinventories/inventory.yaml ./playbooks/restart-servers.yaml`
+
